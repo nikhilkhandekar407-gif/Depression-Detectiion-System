@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Face Expression Detection</title>
+
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+
+    {% block styles %}
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+    {% endblock %}
+</head>
+
+<body>
+
+{% block content %}
+
+<ul style="list-style-type: none; margin: 0; padding: 0; overflow: hidden; background-color: #333;">
+    <li style="float: left;">
+        <a class="active" href="/home" style="display: block; color: white; padding: 14px 16px;">Home</a>
+    </li>
+    <li style="float: left;">
+        <a href="/face" style="display: block; color: white; padding: 14px 16px;">Face</a>
+    </li>
+    <li style="float: left;">
+        <a href="/voice" style="display: block; color: white; padding: 14px 16px;">Voice</a>
+    </li>
+</ul>
+
+<h2 class="heading">{{ data }}</h2>
+
+<!-- Icon -->
+<img class="icon" src="{{ url_for('static', filename='face-detection.svg') }}">
+
+<!-- Detect Button -->
+<a href="/expression">
+    <button class="detect_btn">Detect</button>
+</a>
+<img src="{{ url_for('video_feed') }}" width="700">
+
+<p>Press q to quit</p>
+
+{% endblock %}
+
+</body>
+</html>

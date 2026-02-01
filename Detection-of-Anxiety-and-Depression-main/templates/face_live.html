@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Live Face Detection</title>
+    <style>
+        body {
+            background: #111;
+            color: white;
+            text-align: center;
+            font-family: Arial;
+        }
+        .video-box {
+            margin-top: 20px;
+        }
+        img {
+            border: 3px solid #00ff99;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Real-Time Face Detection</h1>
+    <div class="video-box">
+        <img src="{{ url_for('video_feed') }}" width="850">
+    </div>
+
+    <p>Press CTRL + C in terminal to stop the server.</p>
+</body>
+</html>

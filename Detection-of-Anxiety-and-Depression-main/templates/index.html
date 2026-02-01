@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Anxiety & Depression Detection</title>
+
+    <!-- Bootstrap CDN -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+
+    {% block styles %}
+    <link rel="stylesheet" href="{{ url_for('static', filename='index.css') }}">
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@900&display=swap" rel="stylesheet">
+    {% endblock %}
+</head>
+<body>
+
+    {% block content %}
+    <ul>
+        <li><a class="active" href="/home">Home</a></li>
+        <li><a href="/face">Face</a></li>
+        <li><a href="/voice">Voice</a></li>
+    </ul>
+
+    <h2>Anxiety and Depression Detection</h2>
+    {% endblock %}
+
+</body>
+</html>
